@@ -1,0 +1,96 @@
+/* style.css */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #1e1e1e;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    width: 350px;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 25px;
+    color: #ffffff;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+input {
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid #444;
+    background-color: #2a2a2a;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #0d6efd;
+}
+
+.painel-botoes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* Espaço entre os botões */
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-cadastrar, .btn-mostrar {
+    background-color: #0d6efd;
+    color: #ffffff;
+}
+
+.btn-cadastrar:hover, .btn-mostrar:hover {
+    background-color: #0b5ed7;
+}
+
+.btn-limpar {
+    background-color: transparent;
+    color: #ff4c4c;
+    border: 1px solid #ff4c4c;
+}
+
+.btn-limpar:hover {
+    background-color: rgba(255, 76, 76, 0.1);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+#resultado {
+    text-align: center;
+    font-size: 16px;
+    min-height: 60px; /* Mantém o espaço reservado para o texto */
+    line-height: 1.5;
+}
